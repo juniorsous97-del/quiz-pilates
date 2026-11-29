@@ -1,7 +1,7 @@
 // CONFIGURAÇÕES GERAIS
 const CONFIG = {
     // Insira seu link de checkout abaixo
-    checkoutUrl: 'https://pay.hotmart.com/Y108612365N?off=02pgo223',
+    checkoutUrl: 'https://pay.kirvano.com/pl/fcfdca13-c400-45cd-b8f5-dddd5e92a4f3',
     
     // Fluxo inicial: 
     // 'warm' = Começa com boas-vindas da Amanda, apresentando-se antes das perguntas.
